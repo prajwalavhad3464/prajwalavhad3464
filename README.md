@@ -46,20 +46,11 @@
 
 | Project | Tools | Focus |
 | :--- | :--- | :--- |
-| **[Consumer Complaint & Service SLA Analysis](https://github.com/YOUR_GITHUB_USERNAME/customer-complaint-sql-analysis)** | `SQL` `Power BI` `CSV` | Analyzed financial consumer complaints to track timely response rates, dispute trends, and top recurring issues. |
-| **[Bank Loan Performance & Portfolio Dashboard](https://github.com/YOUR_GITHUB_USERNAME/Bank-Loan-Analysis-PowerBI)** | `SQL` `Power BI` `DAX` | Built a 3-page lending dashboard tracking total applications, MTD/MoM trends, Good vs. Bad Loans, and average DTI. |
-| **[Customer Onboarding & Conversion Funnel Analysis](https://github.com/YOUR_GITHUB_USERNAME/bank-marketing-funnel-analysis)** | `MS Excel` `Power BI` `PowerPoint` | Cleaned marketing funnel data, built Pivot Table summaries, and mapped stage-wise conversion drop-offs with recommendations. |
+| **[Consumer Complaint & Service SLA Analysis](https://github.com/prajwalavhad3464/customer-complaint-sql-analysis)** | `SQL` `Power BI` `CSV` | Analyzed financial consumer complaints to track timely response rates, dispute trends, and top recurring issues. |
+| **[Bank Loan Performance & Portfolio Dashboard](https://github.com/prajwalavhad3464/Bank-Loan-Analysis-PowerBI)** | `SQL` `Power BI` `DAX` | Built a 3-page lending dashboard tracking total applications, MTD/MoM trends, Good vs. Bad Loans, and average DTI. |
+| **[Customer Onboarding & Conversion Funnel Analysis](https://github.com/prajwalavhad3464/bank-marketing-funnel-analysis)** | `MS Excel` `Power BI` `PowerPoint` | Cleaned marketing funnel data, built Pivot Table summaries, and mapped stage-wise conversion drop-offs with recommendations. |
 
----
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
----
 
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/prajwal-avhad-698793240](https://linkedin.com/in/prajwal-avhad-698793240)
